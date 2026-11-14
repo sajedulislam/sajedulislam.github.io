@@ -1,0 +1,13 @@
+Tesseract.js 7.0.0 and Tesseract.js Core 7.0.0
+https://github.com/naptha/tesseract.js
+https://github.com/naptha/tesseract.js-core
+Apache License, Version 2.0. See LICENSE.txt and LICENSE-core.txt.
+The adjacent .LICENSE.txt files contain bundled dependency notices.
+
+The bundled worker is adapted to use the language code when the
+language data is passed as an object. The WebAssembly core is bundled
+in the worker and the English trained data is supplied in memory.
+
+English model from tessdata_fast
+https://github.com/tesseract-ocr/tessdata_fast/
+See LICENSE-language.txt and LICENSE.txt.
