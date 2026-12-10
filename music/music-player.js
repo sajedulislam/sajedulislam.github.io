@@ -864,6 +864,12 @@ const ap = new APlayer({
             url: 'mp3/GulabiSadi.mp3',
             cover: ''
         },
+		{
+            name: 'SankiRap',
+            artist: 'Yeh Saali Aashiqui',
+            url: 'mp3/SankiRap.mp3',
+            cover: ''
+        },
     ],
 	
 });
