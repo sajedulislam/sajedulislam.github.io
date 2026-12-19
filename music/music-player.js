@@ -859,15 +859,21 @@ const ap = new APlayer({
             cover: 'https://images.genius.com/7806f608772a29845b1cc422d09c71f1.1000x1000x1.png'
         },
 		{
-            name: 'GulabiSadi',
+            name: 'Gulabi Sadi',
             artist: 'Sanju Rathod',
             url: 'mp3/GulabiSadi.mp3',
             cover: ''
         },
 		{
-            name: 'SankiRap',
+            name: 'Sanki Rap',
             artist: 'Yeh Saali Aashiqui',
             url: 'mp3/SankiRap.mp3',
+            cover: ''
+        },
+		{
+            name: 'Sound of Salaar',
+            artist: 'Salaar',
+            url: 'mp3/SoundofSalaar.mp3',
             cover: ''
         },
     ],
