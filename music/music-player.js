@@ -876,6 +876,18 @@ const ap = new APlayer({
             url: 'mp3/SoundofSalaar.mp3',
             cover: ''
         },
+		{
+            name: 'Aromale',
+            artist: 'Ekk Deewana Tha',
+            url: 'mp3/Aromale.mp3',
+            cover: ''
+        },
+		{
+            name: 'Hosanna',
+            artist: 'Ekk Deewana Tha',
+            url: 'mp3/Hosanna.mp3',
+            cover: ''
+        },
     ],
 	
 });
